@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_class_copy",
+  "source_file": "\uff38SAS Program'\u8865\u8865\u8865\u8865\uff3a 1.sas",
+  "source_blob_sha": "1c5f80c28faeb2e7c916c3b52d3d65e204c06669",
+  "source_commit": "f6ff76b64c3bf4fdae1d677b5483d64382dd8160",
+  "notes": "Unmodified upstream script run against sashelp.class; autoexec caps rows."
+}

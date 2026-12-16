@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_proc_print_class",
+  "source_file": "\uff38SAS Program'\u8865\u8865\u8865\u8865\uff3a 2.sas",
+  "source_blob_sha": "4d770501a2d58e10c9cf810daea58a364283924c",
+  "source_commit": "f6ff76b64c3bf4fdae1d677b5483d64382dd8160",
+  "notes": "Unmodified upstream script run against sashelp.class; autoexec caps rows."
+}
